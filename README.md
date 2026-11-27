@@ -7,7 +7,7 @@ A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or 
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### RECOMMENDED - Claude.ai (browser)
 
@@ -22,7 +22,7 @@ mkdir -p ~/.claude/skills
 git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master
 ```
 
-## 🔥 The Problem This Solves
+##  The Problem This Solves
 
 Every AI user wastes credits the same way:
 
@@ -38,7 +38,7 @@ Most "prompt generators" make prompts longer. This skill makes them sharper.
 
 ---
 
-## 🎯 Usage
+##  Usage
 
 In Claude, you can invoke the skill naturally:
 
@@ -106,7 +106,7 @@ shallow depth of field --ar 16:9 --v 6 --style raw
 
 negative: blurry, low quality, watermark, cartoon, anime, extra limbs
 ```
-**🎯 Target:** Midjourney · **⚡ Framework:** Visual Descriptor · **💰 Tokens:** Light (~60) · **💡 Strategy:** Comma-separated descriptors over prose, lighting and mood anchored early, aspect ratio and version locked, negative prompt prevents style drift.
+** Target:** Midjourney · ** Framework:** Visual Descriptor · **Tokens:** Light (~60) · ** Strategy:** Comma-separated descriptors over prose, lighting and mood anchored early, aspect ratio and version locked, negative prompt prevents style drift.
 
 ---
 ## Full Example #2: Generating Prompts for Coding
@@ -283,7 +283,7 @@ Prompt Master only uses techniques with reliable, bounded effects. Methods known
 
 ---
 
-## 🚫 37 Credit-Killing Patterns Detected (with Before/After Examples)
+##  37 Credit-Killing Patterns Detected (with Before/After Examples)
 
 <details>
 <summary><h3> Task Patterns (7)</h3></summary>
